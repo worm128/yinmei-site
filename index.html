@@ -129,6 +129,29 @@
             transform: translate(-50%, 0);
         }
 
+        .demo-hover-area {
+            position: relative;
+        }
+
+        .demo-tooltip {
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.2s ease;
+            position: absolute;
+            top: calc(100% + 10px);
+            left: 50%;
+            transform: translate(-50%, -6px);
+            z-index: 60;
+            white-space: nowrap;
+            pointer-events: none;
+        }
+
+        .demo-hover-area:hover .demo-tooltip {
+            opacity: 1;
+            visibility: visible;
+            transform: translate(-50%, 0);
+        }
+
         .feature-icon {
             width: 48px;
             height: 48px;
@@ -204,7 +227,7 @@
             <div class="hidden lg:flex items-center gap-1">
                 <a href="#hero" class="nav-link px-3 py-2 text-sm font-medium text-slate-600 hover:text-primary-600 rounded-lg hover:bg-primary-50 transition-colors">首页</a>
                 <a href="#features" class="nav-link px-3 py-2 text-sm font-medium text-slate-600 hover:text-primary-600 rounded-lg hover:bg-primary-50 transition-colors">功能</a>
-                <a href="http://demo.yinmei.vip/" target="_blank" class="nav-link px-3 py-2 text-sm font-medium text-slate-600 hover:text-primary-600 rounded-lg hover:bg-primary-50 transition-colors">演示</a>
+                <a href="http://demo.yinmei.vip/" target="_blank" class="demo-hover-area nav-link px-3 py-2 text-sm font-medium text-slate-600 hover:text-primary-600 rounded-lg hover:bg-primary-50 transition-colors">演示<span class="demo-tooltip rounded-xl bg-slate-900 px-3 py-2 text-xs font-medium text-white shadow-xl">账号密码均为 <span class="font-bold text-pink-300">admin</span><span class="absolute -top-1 left-1/2 h-2 w-2 -translate-x-1/2 rotate-45 bg-slate-900"></span></span></a>
                 <a href="#pricing" class="nav-link px-3 py-2 text-sm font-medium text-slate-600 hover:text-primary-600 rounded-lg hover:bg-primary-50 transition-colors">价格</a>
                 <a href="https://docs.yinmei.vip" target="_blank" class="nav-link px-3 py-2 text-sm font-medium text-slate-600 hover:text-primary-600 rounded-lg hover:bg-primary-50 transition-colors">文档</a>
                 <a href="#testimonials" class="nav-link px-3 py-2 text-sm font-medium text-slate-600 hover:text-primary-600 rounded-lg hover:bg-primary-50 transition-colors">关于我们</a>
@@ -263,7 +286,7 @@
             <a href="#features" onclick="toggleMobileMenu()"
                class="block px-3 py-2.5 text-sm font-medium text-slate-600 hover:text-primary-600 rounded-lg hover:bg-primary-50 transition-colors">功能</a>
             <a href="http://demo.yinmei.vip" target="_blank" onclick="toggleMobileMenu()"
-               class="block px-3 py-2.5 text-sm font-medium text-slate-600 hover:text-primary-600 rounded-lg hover:bg-primary-50 transition-colors">演示</a>
+               class="block px-3 py-2.5 text-sm font-medium text-slate-600 hover:text-primary-600 rounded-lg hover:bg-primary-50 transition-colors">演示<span class="block text-xs font-normal text-slate-400 mt-0.5">账号密码均为 <span class="font-semibold">admin</span></span></a>
             <a href="#pricing" onclick="toggleMobileMenu()"
                class="block px-3 py-2.5 text-sm font-medium text-slate-600 hover:text-primary-600 rounded-lg hover:bg-primary-50 transition-colors">价格</a>
             <a href="https://docs.yinmei.vip" target="_blank" onclick="toggleMobileMenu()"
